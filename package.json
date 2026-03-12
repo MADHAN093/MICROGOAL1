@@ -3,19 +3,30 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "\"# microgoal\"",
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
+    "dot": "^1.1.3",
     "dotenv": "^17.3.1",
     "express": "^5.2.1",
     "joi": "^18.0.2",
     "jsonwebtoken": "^9.0.3",
-    "mongoose": "^9.2.1"
-  }
+    "mongoose": "^9.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DharmTanwar/MicroGoal.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/DharmTanwar/MicroGoal/issues"
+  },
+  "homepage": "https://github.com/DharmTanwar/MicroGoal#readme"
 }
